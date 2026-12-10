@@ -303,7 +303,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 43
+    y: 0
     width: 1920
     height: 36
   m_SerializedDataModeController:
@@ -728,11 +728,10 @@ MonoBehaviour:
     m_ExpandedIDs:
     - m_Data: 0
     - m_Data: 64756
-    - m_Data: 70082
-    - m_Data: 70084
-    - m_Data: 70086
-    - m_Data: 70486
-    - m_Data: 1000000000
+    - m_Data: 69702
+    - m_Data: 69704
+    - m_Data: 69706
+    - m_Data: 69708
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -766,11 +765,10 @@ MonoBehaviour:
     m_ExpandedIDs:
     - m_Data: 0
     - m_Data: 64756
-    - m_Data: 70078
-    - m_Data: 70080
-    - m_Data: 70082
-    - m_Data: 70084
-    - m_Data: 70086
+    - m_Data: 69702
+    - m_Data: 69704
+    - m_Data: 69706
+    - m_Data: 69708
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -851,8 +849,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Inspector\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1294
-    y: 79
+    x: 1295
+    y: 24
     width: 625
     height: 907
   m_SerializedDataModeController:
@@ -903,7 +901,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 79
+    y: 24
     width: 299
     height: 523
   m_SerializedDataModeController:
@@ -974,8 +972,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Scene\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 300
-    y: 79
+    x: 301
+    y: 24
     width: 992
     height: 523
   m_SerializedDataModeController:
@@ -1522,7 +1520,7 @@ MonoBehaviour:
   m_Position:
     m_Target: {x: 0.41948986, y: 1.6386982, z: -0.14494562}
     speed: 2
-    m_Value: {x: 0.41948947, y: 1.6386975, z: -0.14494549}
+    m_Value: {x: 0.41948986, y: 1.6386982, z: -0.14494562}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1574,7 +1572,7 @@ MonoBehaviour:
   m_Size:
     m_Target: 7.8338656
     speed: 2
-    m_Value: 7.833859
+    m_Value: 7.8338656
   m_Ortho:
     m_Target: 0
     speed: 2
@@ -1733,7 +1731,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 628
+    y: 573
     width: 1293
     height: 358
   m_SerializedDataModeController:
