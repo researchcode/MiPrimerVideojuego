@@ -3,13 +3,14 @@ using UnityEngine;
 
 public class CoinCollector : MonoBehaviour
 {
-    public int monedasNecesarias = 1;
+    private int monedasNecesarias = 1;
     private int monedasRecolectadas = 0;
 
     private void OnTriggerEnter(Collider other)
     {
         if (other.CompareTag("Coin"))
         {
+            Debug.Log("Entró a Coin.");
             monedasRecolectadas++;
 
             Debug.Log("Monedas recolectadas: " + monedasRecolectadas);
